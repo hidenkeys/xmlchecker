@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><ns2:Document xmlns:ns2="urn:iso:std:iso:20022:tech:xsd:acmt.023.001.04">
+    <IdVrfctnReq>
+        <Assgnmt>
+            <MsgId>99999920250829123458429179128470709</MsgId>
+            <CreDtTm>2025-08-29T12:34:58</CreDtTm>
+            <Cretr>
+                <Pty>
+                    <Nm>Crystal Bank</Nm>
+                </Pty>
+            </Cretr>
+            <Assgnr>
+                <Pty>
+                    <Nm>Oso International Bank</Nm>
+                </Pty>
+                <Agt>
+                    <FinInstnId>
+                        <BICFI>999999</BICFI>
+                        <ClrSysMmbId>
+                            <MmbId>999999</MmbId>
+                        </ClrSysMmbId>
+                    </FinInstnId>
+                </Agt>
+            </Assgnr>
+            <Assgne>
+                <Agt>
+                    <FinInstnId>
+                        <BICFI>999012</BICFI>
+                        <ClrSysMmbId>
+                            <MmbId>999012</MmbId>
+                        </ClrSysMmbId>
+                    </FinInstnId>
+                </Agt>
+            </Assgne>
+        </Assgnmt>
+        <Vrfctn>
+            <Id>99999920250829123458429179128470709</Id>
+            <PtyAndAcctId>
+                <Pty>
+                    <Nm>Emmanuel Oso</Nm>
+                </Pty>
+                <Acct>
+                    <Id>
+                        <IBAN>1029384756</IBAN>
+                    </Id>
+                </Acct>
+            </PtyAndAcctId>
+        </Vrfctn>
+    </IdVrfctnReq>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>wXoJDOrtEirCpt0g4/HjQk3dbizCtQCKI5eNFsIyy7Q=</DigestValue></Reference></SignedInfo><SignatureValue>KrdZQq4FjYsm07kVm0yUq5bQQ6QZoDuDtOSS7fBwP/5KZoBq6T6dviyScdCMO18S/vPXC37my8H5&#13;
+EA9IV1hHjKgvbqr/JPIpItxuIE1ZYsggobYra2y7y+Rv03EFvmnT2QniVCJMhAaqyVvQDu1KIpKu&#13;
+vNnuDu9YzXod2Za60m6mTYH8RbBxsCn+cPpm/pZirwqpZlX7v0d2/gfV4Q5yjBVsPCRAHuIWmNzk&#13;
+FVNNFhhR3DzAGmB8DV55tFOoRqmA0XPJppbub7frUhbZgoJemaoloznKfp4Zt9AvXCXLPX7pdJ23&#13;
+ojsqdI6GHRz82ehXH2uaZWUjs6ldtnZMGi/I7Q==</SignatureValue></Signature></ns2:Document>

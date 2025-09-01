@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><ns2:Document xmlns:ns2="urn:iso:std:iso:20022:tech:xsd:acmt.024.001.04">
+    <IdVrfctnRpt>
+        <Assgnmt>
+            <MsgId>99901220250829124253046687667724367</MsgId>
+            <CreDtTm>2025-08-29T12:42:53</CreDtTm>
+            <Assgnr>
+                <Agt>
+                    <FinInstnId>
+                        <BICFI>999012</BICFI>
+                        <ClrSysMmbId>
+                            <MmbId>999012</MmbId>
+                        </ClrSysMmbId>
+                    </FinInstnId>
+                </Agt>
+            </Assgnr>
+            <Assgne>
+                <Pty>
+                    <Nm>XYZ Bank</Nm>
+                </Pty>
+                <Agt>
+                    <FinInstnId>
+                        <BICFI>999999</BICFI>
+                        <ClrSysMmbId>
+                            <MmbId>999999</MmbId>
+                        </ClrSysMmbId>
+                    </FinInstnId>
+                </Agt>
+            </Assgne>
+        </Assgnmt>
+        <OrgnlAssgnmt>
+            <MsgId>99999920250829123458429179128470709</MsgId>
+            <CreDtTm>2025-08-29T12:28:40</CreDtTm>
+        </OrgnlAssgnmt>
+        <Rpt>
+            <OrgnlId>99901220250829124253046687667724367</OrgnlId>
+            <Vrfctn>true</Vrfctn>
+            <OrgnlPtyAndAcctId>
+                <Acct>
+                    <Id>
+                        <IBAN>1029384756</IBAN>
+                    </Id>
+                </Acct>
+            </OrgnlPtyAndAcctId>
+            <UpdtdPtyAndAcctId>
+                <Pty>
+                    <Nm>Emmanuel Oso</Nm>
+                </Pty>
+            </UpdtdPtyAndAcctId>
+        </Rpt>
+        <SplmtryData>
+            <PlcAndNm>AdditionalVerificationDetails</PlcAndNm>
+            <Envlp>
+                <CustomData>
+                    <JtbTin>JTB123456</JtbTin>
+                    <FirsTin>FIRS987654</FirsTin>
+                    <RegistrationCode>RC-2025123</RegistrationCode>
+                    <KycLevel>3</KycLevel>
+                    <Bvn>22345678901</Bvn>
+                </CustomData>
+            </Envlp>
+        </SplmtryData>
+    </IdVrfctnRpt>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>BfHLJHbZ/S/XnoO1QxuntA8EQHAJcPdwKCdhehNpBvY=</DigestValue></Reference></SignedInfo><SignatureValue>db7wIXk/sdWyJRYssSnzpgpLfwLK6nC469aa77YJyVCR0iCOd4YmVa7MHpZm23yW+Mb7vCOiqzRX&#13;
+obW5eqk0uY2Ikj170SA5NaZOKzUr8BvAxO7zSAHj2PaaEdEAMTDDOVJJXGgjaT9oN4idNe11SUaO&#13;
+hWEORrey6I98wVZEq/bolVvgkBJjfnHM3NgDPKs1dPUjOJ71h0Xi4qceEb+crP5cg6ZJljOLL04a&#13;
+3HWoakSCfLTkAfLbRP5i6DRqiMYN2b+qdfuo7PIQ70iatbjnSFkZOZNFRnblaOkLUISy7ZrRI53Z&#13;
+gyTa5Uw4Yb+vtL2EYMvRP5DP/Z+wJE1TyZnvxA==</SignatureValue></Signature></ns2:Document>

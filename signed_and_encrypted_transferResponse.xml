@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><ns2:Document xmlns:ns2="urn:iso:std:iso:20022:tech:xsd:pacs.002.001.12">
+    <FIToFIPmtStsRpt>
+        <GrpHdr>
+            <MsgId>99901220250901102542207142159491001</MsgId>
+            <CreDtTm>2025-09-01T10:25:42</CreDtTm>
+            <InstgAgt>
+                <FinInstnId>
+                    <BICFI>999012</BICFI>
+                    <ClrSysMmbId>
+                        <MmbId>999012</MmbId>
+                    </ClrSysMmbId>
+                </FinInstnId>
+            </InstgAgt>
+            <InstdAgt>
+                <FinInstnId>
+                    <BICFI>999999</BICFI>
+                    <ClrSysMmbId>
+                        <MmbId>999999</MmbId>
+                    </ClrSysMmbId>
+                </FinInstnId>
+            </InstdAgt>
+        </GrpHdr>
+        <OrgnlGrpInfAndSts>
+            <OrgnlMsgId>99999920250901102500569287635463399</OrgnlMsgId>
+            <OrgnlMsgNmId>pacs.008.001.12</OrgnlMsgNmId>
+            <OrgnlCreDtTm>2025-09-01T10:25:004</OrgnlCreDtTm>
+            <GrpSts>ACSC</GrpSts>
+        </OrgnlGrpInfAndSts>
+        <TxInfAndSts><xenc:EncryptedData xmlns:xenc="http://www.w3.org/2001/04/xmlenc#" Type="http://www.w3.org/2001/04/xmlenc#Content"><xenc:EncryptionMethod Algorithm="http://www.w3.org/2009/xmlenc11#aes256-gcm"/><ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<xenc:EncryptedKey><xenc:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#rsa-oaep-mgf1p"/><xenc:CipherData><xenc:CipherValue>UnsHvTBX0lSokOFdIyku4BhBvmureAfrITI9NVax2KQizp6+iYGQ8YXxwy7zU4H8dPLgKmvfsPMx&#13;
+bORLe8sRmiYpvJEHIYNkZCZcoG3C1XRaCTg5vvalfPJzL2RbzFqbZNsaAW/U3BMB7aKWmoOxBD7F&#13;
+W/GMFaotoJTw4kt7wDw02+kFyaa4z9vPOxbK3kzIxXwnYKJ+GNM1UJH4+ef9xuoEWm+biO9rYcm1&#13;
+5dm8wlwVJH+5weOKC8qgA9yC63ZOtlKBBqxtELuTWHIqHwOSlSwQqCuULKwj16DW4K2BulqeSyRZ&#13;
+ajH5let0JtNFBADXS92M4mYlmznVIpq9emWAcw==</xenc:CipherValue></xenc:CipherData></xenc:EncryptedKey></ds:KeyInfo><xenc:CipherData><xenc:CipherValue>m8XKMZ4xgOYjb31nwGNNPZK8+SAvRRrK+AJ7PitaFnChXJQFX37Ex17wneXOgJf0F1EJ+lyBGrrN&#13;
+DCiKyBXtzDzs1FPysQ4qUihFoaU2/pZreL9qHkkmqUUbrNug0BbcmjtY7crnzTDUwJa8w4jE0P1N&#13;
+0eUHgcRffeCb5kpSgL1waqPGeIH9bdDxQaaZPRKGhlSu7SuZDAcefG7arxUVpaT1YDWERQ8L77sw&#13;
+tnO2SQE41/8PesgqA90HHVy8gs+DB58Fccc6y3qIhD6r+UHMb7OoUiu7TUZJui2TGYx+st0aIY2l&#13;
+yqMLIdatxWM3lx0zwP4A8QvDpynma+i+lIvcdOV/rGkuVdZHVWCNU0s86opcB1mYeR0tE+o5kpAO&#13;
+LCVoaCn1XG2q1fhJngwdm7ic3kXM4CY3UISqQf7BExeYVahfvgNIeg2txNDD4OlOnIAQmgGVXEJl&#13;
+kD7fMr3bM0Y0ov8l3MvTYFqJEd18iy8k4HgjxEO0hjGUel4ofbNKgg/jAFmoG7P2yGflcp9dISEM&#13;
+xQ+IGGbUiqYtiOgZ5g3nXlrWi+KbH8GiRDJPsJQ33bkFRaTGtFoTg68twfokYQXDs1tt8L3qo3w3&#13;
+trup6fL+YJSUYFMp0xxeNVr/0zwCHC0SsIWTlLCPse3ErmjyYK2XYaeRz1Cfrylh1cOPN4rwkmU6&#13;
+Es/CA58kxadO2ia7hn0GIy5gBjfbCWUd4Vd/akh4uX1ytxeSJB6gi8x+c4L+PoiF456Og6HqyZDM&#13;
+3U23XuNqPH6enAKCXuaHMeVTkGDm5CMD5zj/BNMno0AoUb8e2fy7e66TUUThAwrSThpIp57Dv+Kz&#13;
+TGISTY8AcUtlfAcrpPORlochElL4EUvmzHLTizM2cRZBnA==</xenc:CipherValue></xenc:CipherData></xenc:EncryptedData></TxInfAndSts>
+    </FIToFIPmtStsRpt>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>y/em0knTjwBUGcyVztvN4ixnvfxDC3zac5XZB234DkU=</DigestValue></Reference></SignedInfo><SignatureValue>P5gwxdL/f62bYfJlrlSVNW58I20ZB023vUKvHEt/Ez/f/Z3QO/P6iom9d98k/yTeDoNqqTY2k6ys&#13;
+xyTPwpD4wvfZVdOYoUarHLKb0XSOjJWhD30L6Ji78Pb5G/RhHEsuV78fk7nwkFkYCcYA+gZj5yrD&#13;
+X7m7BYIfs/iIZQrRI5BLxFYCOi+hMy36YeEeP9TiIs+1Hlp183++0yHcqdJiR+RHL3PPNc76KltW&#13;
+OVIasKD7YYF2a3frhvqu9i/k3xDqT+7wg6lqWLo82vXGJNMlcXlGpnOXlkSskVrIGpLGb8amfGHK&#13;
+3wmoJaKAdqjPYJaLTW9qgvnzK3Hhrrm/gjakSQ==</SignatureValue></Signature></ns2:Document>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><ns2:Document xmlns:ns2="urn:iso:std:iso:20022:tech:xsd:acmt.024.001.04">
+    <IdVrfctnRpt>
+        <Assgnmt>
+            <MsgId>99901220250829124253046687667724367</MsgId>
+            <CreDtTm>2025-08-29T12:42:53</CreDtTm>
+            <Assgnr>
+                <Agt>
+                    <FinInstnId>
+                        <BICFI>999012</BICFI>
+                        <ClrSysMmbId>
+                            <MmbId>999012</MmbId>
+                        </ClrSysMmbId>
+                    </FinInstnId>
+                </Agt>
+            </Assgnr>
+            <Assgne>
+                <Pty>
+                    <Nm>XYZ Bank</Nm>
+                </Pty>
+                <Agt>
+                    <FinInstnId>
+                        <BICFI>999999</BICFI>
+                        <ClrSysMmbId>
+                            <MmbId>999999</MmbId>
+                        </ClrSysMmbId>
+                    </FinInstnId>
+                </Agt>
+            </Assgne>
+        </Assgnmt>
+        <OrgnlAssgnmt>
+            <MsgId>99999920250829123458429179128470709</MsgId>
+            <CreDtTm>2025-08-29T12:28:40</CreDtTm>
+        </OrgnlAssgnmt>
+        <Rpt>
+            <OrgnlId>99901220250829124253046687667724367</OrgnlId>
+            <Vrfctn>true</Vrfctn>
+            <OrgnlPtyAndAcctId>
+                <Acct>
+                    <Id>
+                        <IBAN>1029384756</IBAN>
+                    </Id>
+                </Acct>
+            </OrgnlPtyAndAcctId>
+            <UpdtdPtyAndAcctId>
+                <Pty>
+                    <Nm>Emmanuel Oso</Nm>
+                </Pty>
+            </UpdtdPtyAndAcctId>
+        </Rpt>
+        <SplmtryData><xenc:EncryptedData xmlns:xenc="http://www.w3.org/2001/04/xmlenc#" Type="http://www.w3.org/2001/04/xmlenc#Content"><xenc:EncryptionMethod Algorithm="http://www.w3.org/2009/xmlenc11#aes256-gcm"/><ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<xenc:EncryptedKey><xenc:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#rsa-oaep-mgf1p"/><xenc:CipherData><xenc:CipherValue>bhFaMQVlxMSQp1KCB+So+FPldcE24Gdra3jKVcVJ4PLSmWbRjcODOA6a9taaV7X/uNiWI/0R6uHU&#13;
+Hux/jWnKW5RjICp2sR3qc7BX+Hmb2oE1hdtcF8BlO/vvpaSZbt5vv9r54JnWoQKaPCTFDOpnlpf5&#13;
+HsjwmhvArEIn5x5+hu4eW9T+50BaalruFkrDY4unjpXBYDMd6Mb7tqUy1kuqEHXUxBMManUXFNOq&#13;
+JEx4UmteabFa1A115xeHM8Gyv0ie971HdTdshVN/2oMVBiij6pJNsIuQZ4Yled1HAHb3apJc85E1&#13;
+VaIJOsg1ENCFbvaEYzdVKN0YbejDLNF3KSvLLg==</xenc:CipherValue></xenc:CipherData></xenc:EncryptedKey></ds:KeyInfo><xenc:CipherData><xenc:CipherValue>4SOjUi0Gp/EEGAuzcZ+ggf6silB8DADCdnu4G0/IKlBkShPsTSVTbLeS6mvSVZIWXvYmgqMQSSqb&#13;
+gB2glbdAmQp12HkWSCZIEKfq0hGYqOliQFw+drFq64iUJaCSvTEMts0pCP9MkWoeF1ivN93SYO20&#13;
+yfOdNouIINLNJ0mJqhzJoEi3/vL9zs9L57uJ5zAO6DR0vRNJtUvP3psytvqmAZvtvalzvP0FpaIc&#13;
+xoa4jgI4IAY86MEJpv0cwOD3jNi0Y8ruoUdEI5fzZLZUrO8zlcqK6pmUZ1IK8TahzdaQs9TMK/ys&#13;
+xBag9ovTyv0dVw9Wya/tvyhz0MltzDFYvvN1n+1EyfDCrI0vZwyqCPj6wbFJN3w8dGSVCcN4iDyZ&#13;
+fyYWSa4VdlJ1fNSJtITaf8VakzAy+uc1YISqrvO8ezuQS6xaQTHDjPitelWfZURzVSgAh+WGPuv4&#13;
+mCSS5cwgWOMFkgK82GZVhBIy8QlQ3s8s1gwDUwRXD5tSKn5PbciNfpmA+EDVxZh7+3kK4hV3vmbr&#13;
+8In1i6e+ea6FcBL0NMRLEQucocs6tlZ6TGeUIQMkS+lYJGB86ULsmYstFmLVRTD4x1QdPA==</xenc:CipherValue></xenc:CipherData></xenc:EncryptedData></SplmtryData>
+    </IdVrfctnRpt>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>BfHLJHbZ/S/XnoO1QxuntA8EQHAJcPdwKCdhehNpBvY=</DigestValue></Reference></SignedInfo><SignatureValue>db7wIXk/sdWyJRYssSnzpgpLfwLK6nC469aa77YJyVCR0iCOd4YmVa7MHpZm23yW+Mb7vCOiqzRX&#13;
+obW5eqk0uY2Ikj170SA5NaZOKzUr8BvAxO7zSAHj2PaaEdEAMTDDOVJJXGgjaT9oN4idNe11SUaO&#13;
+hWEORrey6I98wVZEq/bolVvgkBJjfnHM3NgDPKs1dPUjOJ71h0Xi4qceEb+crP5cg6ZJljOLL04a&#13;
+3HWoakSCfLTkAfLbRP5i6DRqiMYN2b+qdfuo7PIQ70iatbjnSFkZOZNFRnblaOkLUISy7ZrRI53Z&#13;
+gyTa5Uw4Yb+vtL2EYMvRP5DP/Z+wJE1TyZnvxA==</SignatureValue></Signature></ns2:Document>

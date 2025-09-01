@@ -1,0 +1,9 @@
+name: xml-pattern-checker
+services:
+- name: web
+  source_dir: /
+  run_command: python xml_checker_web.py
+  environment_slug: python
+  instance_count: 1
+  instance_size_slug: basic-xxs
+  http_port: 8000

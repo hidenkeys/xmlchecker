@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><ns2:Document xmlns:ns2="urn:iso:std:iso:20022:tech:xsd:pacs.002.001.12">
+    <FIToFIPmtStsRpt>
+        <GrpHdr>
+            <MsgId>99901220250901102542207142159491001</MsgId>
+            <CreDtTm>2025-09-01T10:25:42</CreDtTm>
+            <InstgAgt>
+                <FinInstnId>
+                    <BICFI>999012</BICFI>
+                    <ClrSysMmbId>
+                        <MmbId>999012</MmbId>
+                    </ClrSysMmbId>
+                </FinInstnId>
+            </InstgAgt>
+            <InstdAgt>
+                <FinInstnId>
+                    <BICFI>999999</BICFI>
+                    <ClrSysMmbId>
+                        <MmbId>999999</MmbId>
+                    </ClrSysMmbId>
+                </FinInstnId>
+            </InstdAgt>
+        </GrpHdr>
+        <OrgnlGrpInfAndSts>
+            <OrgnlMsgId>99999920250901102500569287635463399</OrgnlMsgId>
+            <OrgnlMsgNmId>pacs.008.001.12</OrgnlMsgNmId>
+            <OrgnlCreDtTm>2025-09-01T10:25:004</OrgnlCreDtTm>
+            <GrpSts>ACSC</GrpSts>
+        </OrgnlGrpInfAndSts>
+        <TxInfAndSts> <InstgAgt>
+                <FinInstnId>
+                    <BICFI>999012</BICFI>
+                    <ClrSysMmbId>
+                        <MmbId>999012</MmbId>
+                    </ClrSysMmbId>
+                </FinInstnId>
+            </InstgAgt>
+            <InstdAgt>
+                <FinInstnId>
+                    <BICFI>999999</BICFI>
+                    <ClrSysMmbId>
+                        <MmbId>999999</MmbId>
+                    </ClrSysMmbId>
+                </FinInstnId>
+            </InstdAgt>
+            <OrgnlTxRef>
+                <IntrBkSttlmDt>2025-02-25Z</IntrBkSttlmDt>
+            </OrgnlTxRef>
+        </TxInfAndSts>
+    </FIToFIPmtStsRpt>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>y/em0knTjwBUGcyVztvN4ixnvfxDC3zac5XZB234DkU=</DigestValue></Reference></SignedInfo><SignatureValue>P5gwxdL/f62bYfJlrlSVNW58I20ZB023vUKvHEt/Ez/f/Z3QO/P6iom9d98k/yTeDoNqqTY2k6ys&#13;
+xyTPwpD4wvfZVdOYoUarHLKb0XSOjJWhD30L6Ji78Pb5G/RhHEsuV78fk7nwkFkYCcYA+gZj5yrD&#13;
+X7m7BYIfs/iIZQrRI5BLxFYCOi+hMy36YeEeP9TiIs+1Hlp183++0yHcqdJiR+RHL3PPNc76KltW&#13;
+OVIasKD7YYF2a3frhvqu9i/k3xDqT+7wg6lqWLo82vXGJNMlcXlGpnOXlkSskVrIGpLGb8amfGHK&#13;
+3wmoJaKAdqjPYJaLTW9qgvnzK3Hhrrm/gjakSQ==</SignatureValue></Signature></ns2:Document>

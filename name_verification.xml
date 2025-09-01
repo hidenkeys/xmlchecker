@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<ns2:Document xmlns:ns2="urn:iso:std:iso:20022:tech:xsd:acmt.023.001.04">
+    <IdVrfctnReq>
+        <Assgnmt>
+            <MsgId>99999920250516123045483920137465023</MsgId>
+            <CreDtTm>2025-08-28T17:16:36</CreDtTm>
+            <Cretr>
+                <Pty>
+                    <Nm>Crystal Bank</Nm>
+                </Pty>
+            </Cretr>
+            <Assgnr>
+                <Pty>
+                    <Nm>Oso International Bank</Nm>
+                </Pty>
+                <Agt>
+                    <FinInstnId>
+                        <BICFI>999999</BICFI>
+                        <ClrSysMmbId>
+                            <MmbId>999999</MmbId>
+                        </ClrSysMmbId>
+                    </FinInstnId>
+                </Agt>
+            </Assgnr>
+            <Assgne>
+                <Agt>
+                    <FinInstnId>
+                        <BICFI>999012</BICFI>
+                        <ClrSysMmbId>
+                            <MmbId>999012</MmbId>
+                        </ClrSysMmbId>
+                    </FinInstnId>
+                </Agt>
+            </Assgne>
+        </Assgnmt>
+        <Vrfctn>
+            <Id>99999920250516123045483920137465033</Id>
+            <PtyAndAcctId>
+                <Pty>
+                    <Nm>Emmanuel Oso</Nm>
+                </Pty>
+                <Acct>
+                    <Id>
+                        <IBAN>1029384756</IBAN>
+                    </Id>
+                </Acct>
+            </PtyAndAcctId>
+        </Vrfctn>
+    </IdVrfctnReq>
+</ns2:Document>

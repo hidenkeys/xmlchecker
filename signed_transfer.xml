@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><ns2:Document xmlns:ns2="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.12">
+    <FIToFICstmrCdtTrf>
+        <GrpHdr>
+            <MsgId>99999920250901102500569287635463399</MsgId>
+            <CreDtTm>2025-09-01T10:25:00</CreDtTm>
+            <BtchBookg>false</BtchBookg>
+            <NbOfTxs>1</NbOfTxs>
+            <SttlmInf>
+                <SttlmMtd>CLRG</SttlmMtd>
+            </SttlmInf>
+            <InstgAgt>
+                <FinInstnId>
+                    <BICFI>999999</BICFI>
+                    <ClrSysMmbId>
+                        <MmbId>999999</MmbId>
+                    </ClrSysMmbId>
+                </FinInstnId>
+            </InstgAgt>
+            <InstdAgt>
+                <FinInstnId>
+                    <BICFI/>
+                    <ClrSysMmbId>
+                        <MmbId>999012</MmbId>
+                    </ClrSysMmbId>
+                </FinInstnId>
+            </InstdAgt>
+        </GrpHdr>
+        <CdtTrfTxInf>
+            <PmtId>
+                <InstrId>99999999901220250901102500151354250</InstrId>
+                <EndToEndId>99999992542248981781142261849438578</EndToEndId>
+                <TxId>99999920250901102500858925951140977</TxId>
+            </PmtId>
+            <PmtTpInf>
+                <ClrChanl>RTNS</ClrChanl>
+                <SvcLvl>
+                    <Prtry>0100</Prtry>
+                </SvcLvl>
+                <LclInstrm>
+                    <Prtry>CTAA</Prtry>
+                </LclInstrm>
+                <CtgyPurp>
+                    <Prtry>001</Prtry>
+                </CtgyPurp>
+            </PmtTpInf>
+            <IntrBkSttlmAmt Ccy="NGN">100000.00</IntrBkSttlmAmt>
+            <IntrBkSttlmDt>2025-08-30T17:16:36</IntrBkSttlmDt>
+            <ChrgBr>SLEV</ChrgBr>
+            <InstgAgt>
+                <FinInstnId>
+                    <BICFI/>
+                    <ClrSysMmbId>
+                        <MmbId>999999</MmbId>
+                    </ClrSysMmbId>
+                </FinInstnId>
+            </InstgAgt>
+            <InstdAgt>
+                <FinInstnId>
+                    <BICFI/>
+                    <ClrSysMmbId>
+                        <MmbId>999012</MmbId>
+                    </ClrSysMmbId>
+                </FinInstnId>
+            </InstdAgt>
+            <Dbtr>
+                <Nm>letima pro</Nm>
+            </Dbtr>
+            <DbtrAcct>
+                <Id>
+                    <IBAN>0123456789</IBAN>
+                </Id>
+                <Nm>letima pro</Nm>
+            </DbtrAcct>
+            <DbtrAgt>
+                <FinInstnId>
+                    <ClrSysMmbId>
+                        <MmbId>999999</MmbId>
+                    </ClrSysMmbId>
+                </FinInstnId>
+            </DbtrAgt>
+            <CdtrAgt>
+                <FinInstnId>
+                    <ClrSysMmbId>
+                        <MmbId>999012</MmbId>
+                    </ClrSysMmbId>
+                </FinInstnId>
+            </CdtrAgt>
+            <Cdtr>
+                <Nm>luming ho</Nm>
+            </Cdtr>
+            <CdtrAcct>
+                <Id>
+                    <IBAN>1234567890</IBAN>
+                </Id>
+                <Nm>luming ho</Nm>
+            </CdtrAcct>
+            <InstrForNxtAgt>
+                <InstrInf>/BNF/Beneficiary info</InstrInf>
+            </InstrForNxtAgt>
+            <InstrForNxtAgt>
+                <InstrInf>/SMPL/Sample data</InstrInf>
+            </InstrForNxtAgt>
+            <RmtInf>
+                <Ustrd>Payment for invoice 223344, August 2025 settlement</Ustrd>
+            </RmtInf>
+        </CdtTrfTxInf>
+        <SplmtryData>
+            <PlcAndNm>AdditionalVerificationDetails</PlcAndNm>
+            <Envlp>
+                <CustomData>
+                    <KycLevel>2</KycLevel>
+                    <Bvn>12345678901</Bvn>
+                </CustomData>
+            </Envlp>
+        </SplmtryData>
+    </FIToFICstmrCdtTrf>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>jKNgR78hpdM3KFq6RUREmN4bzUJPo9zGjJpjsPtI2SY=</DigestValue></Reference></SignedInfo><SignatureValue>ppnWhX66gexM1R563R4WwjCwDoeT6kZc5JXHl052/zd4oqot3aFDE2xWOWmuyaSKX6pToC6siM/R&#13;
+XgLqVIV82Gxdgmxwgi9maXbDGCO98FQaA9S41ujrSVMstp3OOCn/DlHGBn1xjfCSOOuAOHqI27m9&#13;
+CyyU5kBBjiOkYcmhMx8VnSKWPmzjIv4FkfWWb2LF9nXyxS062cc3ri4bqaPsO6tgcJ/ZGTh8ZTzy&#13;
+2nhhjTZZpsH8DtW7WhDsCJidUjFvxlIzagufnV/KUFgJuQEKP88m/y1IamS3WmsylJWykmQtBSYc&#13;
+ZkFdB1+dDoW26IH2l2dFFawnE0C0fXcYHZuEEQ==</SignatureValue></Signature></ns2:Document>

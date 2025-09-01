@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><ns2:Document xmlns:ns2="urn:iso:std:iso:20022:tech:xsd:acmt.023.001.04">
+    <IdVrfctnReq><xenc:EncryptedData xmlns:xenc="http://www.w3.org/2001/04/xmlenc#" Type="http://www.w3.org/2001/04/xmlenc#Content"><xenc:EncryptionMethod Algorithm="http://www.w3.org/2009/xmlenc11#aes256-gcm"/><ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<xenc:EncryptedKey><xenc:EncryptionMethod Algorithm="http://www.w3.org/2001/04/xmlenc#rsa-oaep-mgf1p"/><xenc:CipherData><xenc:CipherValue>Vom1bVDbiaWoMzOGQHJRcCF3/gij7QwWU4ESFfHhuVthsjCpT9YchRK7WMvGP6yHoPt2sWzfQg+m&#13;
+uAJ+PR4fVGQwihyHsuSZ3XpniTs1p3WRL/bRgnJFxn/hfC1vGP56Xu3xY1eVL4LCRxwtPzhm4EGL&#13;
+NDWXs1Asw/I+xyf66tUKYIW2dksMu4hC8c9PtAMXGS1hryg//Cl3Rqvat95qylHwGuDq10cQu66g&#13;
+eAFdpO/Cv52AkZtMoEwleTF3DfJEGv7E5OX31xmL+2TfJo9mAY7PUnTuokqycDnnU8hl5bWtdHxT&#13;
+i9VI8CWJRrOF9EyfiqZOvGn3hgAWD5lTR/dyKA==</xenc:CipherValue></xenc:CipherData></xenc:EncryptedKey></ds:KeyInfo><xenc:CipherData><xenc:CipherValue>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&#13;
+zgOgMAHe021ThSkapbmLOc7ylPk=</xenc:CipherValue></xenc:CipherData></xenc:EncryptedData></IdVrfctnReq>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>wXoJDOrtEirCpt0g4/HjQk3dbizCtQCKI5eNFsIyy7Q=</DigestValue></Reference></SignedInfo><SignatureValue>KrdZQq4FjYsm07kVm0yUq5bQQ6QZoDuDtOSS7fBwP/5KZoBq6T6dviyScdCMO18S/vPXC37my8H5&#13;
+EA9IV1hHjKgvbqr/JPIpItxuIE1ZYsggobYra2y7y+Rv03EFvmnT2QniVCJMhAaqyVvQDu1KIpKu&#13;
+vNnuDu9YzXod2Za60m6mTYH8RbBxsCn+cPpm/pZirwqpZlX7v0d2/gfV4Q5yjBVsPCRAHuIWmNzk&#13;
+FVNNFhhR3DzAGmB8DV55tFOoRqmA0XPJppbub7frUhbZgoJemaoloznKfp4Zt9AvXCXLPX7pdJ23&#13;
+ojsqdI6GHRz82ehXH2uaZWUjs6ldtnZMGi/I7Q==</SignatureValue></Signature></ns2:Document>
